@@ -24,22 +24,22 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+1.PROCEDURE (Student Version)
+2.Open Autodesk Fusion 360 and create a new design file.
+3.Study the given mechanical assembly and identify all the individual components.
+4.Create the sketch for the Base component using the given dimensions.
+5.Use the required solid modeling features to convert the sketch into a 3D model.
+6.Similarly, create the Finger component and save it.
+7.Design the Gear Linkage component according to the given drawing.
+8.Create the Secondary Linkage component using the specified dimensions.
+9.Save all the designed components separately.
+10.Create a new design file for the assembly process.
+11.Import all the components using Insert → Derive.
+12.Place the Base component on the X-Y plane as the fixed part.
+1Use the Align command to position the Gear Linkage in its correct slot.
+13.lign the Secondary Linkage and Finger components with their respective locations.
+14.Use the Move command to make necessary adjustments and complete the assembly.
+15.Generate the Orthographic View of the assembled model by creating the Front, Top, and Side views.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
@@ -48,6 +48,9 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="651" height="718" alt="image" src="https://github.com/user-attachments/assets/ae556d2e-8d89-437d-931c-563f8087aade" />
+
+<img width="1000" height="708" alt="image" src="https://github.com/user-attachments/assets/3a68c367-63b6-4ba8-a4f7-e9029a206e96" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
